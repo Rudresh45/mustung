@@ -1,0 +1,233 @@
+        *{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bolder;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: #0d0d0d;
+            color: #e6e6e6;
+            scroll-behavior: smooth;
+        }
+        nav{
+            top: 0;
+            position: sticky;
+            padding: 10px;
+            background-image: linear-gradient(90deg, rgba(18,18,18,0.85), rgba(13,13,13,0.85), rgba(18,18,18,0.85));
+            backdrop-filter: blur(8px);
+            display: flex;
+            justify-content: space-between;
+            height: 75px;
+            border-bottom: 1px solid #d4af37;
+            /* border: 2px solid black; */
+            box-shadow: 0 2px 12px rgba(212,175,55,0.15);
+            z-index: 1000;
+        }
+        .navbar{ align-items: center; }
+
+
+        .menu,.logo{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            height: 75%;
+            width: 400px;
+            /* border: 2px solid red; */
+
+        }
+        .menu{ gap: 16px; }
+        nav .menu a{
+            position: relative;
+            padding: 8px 10px;
+            letter-spacing: 0.5px;
+            font-weight: 700;
+            transition: color 0.25s ease;
+        }
+        nav .menu a::after{
+            content: "";
+            position: absolute;
+            left: 10px;
+            right: 10px;
+            bottom: 2px;
+            height: 2px;
+            background: linear-gradient(90deg, #d4af37, #ffd700);
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 0.25s ease;
+            border-radius: 2px;
+        }
+        nav .menu a:hover::after{ transform: scaleX(1); }
+
+        .logo img{
+            margin-top: 10px;
+            height: 100px;
+            width: 150px;
+            border-radius: 20px;
+            transition: transform 200ms ease, filter 200ms ease, box-shadow 200ms ease;
+        }
+        .logo img:hover{
+            transform: rotate(-3deg) scale(1.03);
+            filter: drop-shadow(0 0 12px rgba(212,175,55,0.45));
+            box-shadow: 0 0 0 2px rgba(212,175,55,0.25);
+        }
+        a{
+            color: #d4af37;
+            text-decoration: none;
+        }
+        img{
+            /* display: flex; */
+            /* align-items: center; */
+            padding: left 15px; ;
+            height:150px;
+
+        }
+        #info + #img :hover{
+            /* position: relative;
+            transform: scale(1.1);
+            transition: all 1s; */
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        a:hover{
+            border-bottom: 1px solid transparent;
+            color: #ffe08a;
+            /* transition-duration: 2s;
+            transition-timing-function: ease-in-out;
+            transition-delay: 0.2s; */
+            transition: color 200ms ease-in;
+        }
+        footer{
+            background-color: #121212;
+            color: #d4af37;
+            text-align: center;
+            padding: 14px 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            min-height: 50px;
+        }
+        .footer-content{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            max-width: 1100px;
+            margin: 0 auto 8px;
+            padding: 6px 10px;
+        }
+        .footer-content .contact, .footer-content .social{ display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+        .footer-content a{ color: #d4af37; text-decoration: none; }
+        .footer-content a:hover{ color: #ffe08a; }
+        .pill{
+            display: inline-flex; 
+            align-items: center; gap: 8px;
+            padding: 6px 10px; border-radius: 999px; background: rgba(212,175,55,0.1);
+            box-shadow: 0 0 0 1px rgba(212,175,55,0.35);
+        }
+        .pill:hover{ background: rgba(255,224,138,0.15); box-shadow: 0 0 0 1px rgba(255,224,138,0.45); }
+        .icon-pill{
+            display: inline-flex; width: 34px; height: 34px; align-items: center; justify-content: center; border-radius: 999px;
+            background: rgba(212,175,55,0.1); box-shadow: 0 0 0 1px rgba(212,175,55,0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        }
+        .icon-pill:hover{ 
+            transform: translateY(-1px); 
+            background: rgba(255,224,138,0.15);
+             box-shadow: 0 0 0 1px rgba(255,224,138,0.45);
+             }
+        .footer-social{
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 10px;
+            max-width: 1100px;
+            margin: 6px auto 0;
+            padding: 0 10px;
+        }
+        #Mustang{
+
+            margin: 20px;
+            display: flex;
+            justify-content: right;
+            align-items: right;
+            height: 150%;
+            /* width: 5000px; */
+            border: 1px solid #3a3a3a;
+            border-radius: 10px;
+        }
+        #Mustang img{
+            height: 250px;
+            width: 650px;
+            border-radius: 10px;
+        }
+        #Mustang>#info{
+            margin: 20px;
+            font-size: 20px;
+            text-align: justify;
+        }
+        #video{
+            padding: 20px;
+            
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        /* Car section (Mustang 2024 GT) */
+        .car-section{
+            margin: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            border: 1px solid #3a3a3a;
+            border-radius: 10px;
+            padding: 16px;
+            background: linear-gradient(180deg, rgba(20,20,20,0.6), rgba(12,12,12,0.6));
+        }
+        .car-section #info{ flex: 1; }
+        .car-section #info h2{ color: #d4af37; margin-bottom: 10px; }
+        .car-section #info p{ line-height: 1.6; }
+        .car-section #img{ flex: 1; display: flex; justify-content: center; }
+        .car-section #img img{
+            width: 100%;
+            max-width: 650px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 0 0 1px rgba(212,175,55,0.25);
+        }
+        /* Responsive */
+        @media (max-width: 768px){
+            nav{
+                height: auto;
+                padding: 10px 12px;
+            }
+            .nav-toggle{ display: inline-block; }
+            .menu{
+                position: absolute;
+                top: 75px;
+                left: 0;
+                right: 0;
+                background: #0f0f0f;
+                border-top: 1px solid #3a3a3a;
+                flex-direction: column;
+                gap: 8px;
+                padding: 12px;
+                display: none;
+            }
+            nav.open .menu{ display: flex; }
+            .logo{ width: auto; }
+            #Mustang{
+                flex-direction: column;
+                align-items: stretch;
+            }
+            #video video{ width: 100% !important; }
+            .car-section{ flex-direction: column; }
+            .car-section #img img{ height: 220px; }
+            .footer-content{ flex-direction: column; align-items: flex-start; gap: 8px; }
+        }
+        @media (max-width: 420px){
+            a{ font-size: 14px; }
+            .nav-toggle{ padding: 4px 8px; }
+        }
